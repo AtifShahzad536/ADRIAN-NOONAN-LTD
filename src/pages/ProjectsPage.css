@@ -7,8 +7,12 @@
 
 .projects-page-intro {
   background-color: #F6F3EE;
-  padding-top: 40px;
-  padding-bottom: 28px;
+  padding-top: 32px;
+  padding-bottom: 20px;
+}
+
+.projects-page-intro .section-heading {
+  margin-bottom: 8px;
 }
 
 .projects-page-intro__top {

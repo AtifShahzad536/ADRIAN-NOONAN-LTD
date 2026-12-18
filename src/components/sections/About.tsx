@@ -1,7 +1,7 @@
 import React from 'react';
 import { BrickWall, PaintRoller, ArrowRight } from 'lucide-react';
 import { BUSINESS_INFO } from '../../data/business';
-import heroBrickwork from '../../assets/images/hero/hero-2-brickwork.jpg';
+import galleryBrickwork from '../../assets/images/gallery/gallery-2-repointing.jpg';
 import { scrollToSection } from '../../utils/scroll';
 import { useReveal } from '../../hooks/useReveal';
 import { RatingStars } from '../common/RatingStars';
@@ -17,12 +17,12 @@ export const About: React.FC = () => {
         <div className="about-split-media">
           <figure className="about-diag about-diag--first">
             <img
-              src={heroBrickwork}
-              alt="Traditional London bricklaying and mortar repointing work"
+              src={galleryBrickwork}
+              alt="Close-up of traditional London brickwork and mortar joints"
               loading="lazy"
               decoding="async"
               className="about-diag__img"
-              style={{ objectPosition: 'center 78%' }}
+              style={{ objectPosition: 'center center' }}
             />
             <figcaption className="about-diag__badge">
               <span className="about-diag__icon">

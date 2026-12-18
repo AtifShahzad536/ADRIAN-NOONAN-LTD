@@ -1,7 +1,10 @@
-import hero2 from '../assets/images/hero/hero-2-brickwork.jpg';
+import hero3 from '../assets/images/hero/hero-3-period-interior.jpg';
 import hero4 from '../assets/images/hero/hero-4-craftsman-painting.jpg';
 import hero5 from '../assets/images/hero/hero-5-traditional-exterior.jpg';
+import svcBrickClean from '../assets/images/services/brick-repointing-clean.jpg';
+import svcPlasteringRoller from '../assets/images/services/service-plastering.jpg';
 import svcRoofing from '../assets/images/services/service-roofing-carpentry.jpg';
+import gallery2 from '../assets/images/gallery/gallery-2-repointing.jpg';
 import gallery5 from '../assets/images/gallery/gallery-5-interior-redecoration.jpg';
 import gallery6 from '../assets/images/gallery/gallery-6-carpentry-joinery.jpg';
 
@@ -42,8 +45,8 @@ export const HOUSE_PROJECTS: HouseProject[] = [
     workDone:
       'Coordinated strip-out, structural repairs, plastering, internal carpentry, timber window restoration and full interior redecoration overseen personally by Adrian.',
     servicesUsed: ['Property Refurbishment', 'Plastering', 'Carpentry & Joinery', 'Decorating'],
-    image: gallery5,
-    imageAlt: 'Refurbished Victorian living space with fireplace and wall panelling',
+    image: hero3,
+    imageAlt: 'Refurbished reception room with coffered ceiling, fireplace and tall windows',
     hotspot: { x: 42, y: 68 },
     stages: [
       {
@@ -63,8 +66,8 @@ export const HOUSE_PROJECTS: HouseProject[] = [
       {
         stage: 'After',
         caption: 'Clean, finished period living room ready for occupation.',
-        src: gallery5,
-        alt: 'Finished period living room with fireplace and wall panelling',
+        src: hero3,
+        alt: 'Finished reception room with marble fireplace and coffered ceiling',
         objectPosition: 'center center',
       },
     ],
@@ -83,21 +86,24 @@ export const HOUSE_PROJECTS: HouseProject[] = [
     stages: [
       {
         stage: 'Before',
-        caption: 'Inspection of weathered roof tiles, valleys and rainwater run-off.',
-        src: hero2,
-        alt: 'London brick chimneys and roofline',
+        caption: 'Inspection of existing facade, upper roofline and rainwater run-off.',
+        src: hero5,
+        alt: 'Traditional London brick townhouse facade and upper roofline',
+        objectPosition: 'center 58%',
       },
       {
         stage: 'During',
         caption: 'Replacing damaged slates, mortar fillets and gutter brackets.',
         src: svcRoofing,
         alt: 'Slate roof surface and ridge repair',
+        objectPosition: 'center center',
       },
       {
         stage: 'After',
         caption: 'Weather-tight roofline protecting the upper-storey brickwork.',
         src: '/images/hero/Hero%20image%204.webp',
         alt: 'Completed slate roof repair on a North London Victorian terrace',
+        objectPosition: 'center 40%',
       },
     ],
   },
@@ -109,27 +115,30 @@ export const HOUSE_PROJECTS: HouseProject[] = [
     workDone:
       'Raking out failed cement mortar, replacing spalled London stock bricks and repointing elevations in breathable lime mortar to prevent trapped damp.',
     servicesUsed: ['Repointing (Lime Mortar)', 'Bricklaying', 'Exterior Repairs'],
-    image: hero2,
-    imageAlt: 'Traditional London red brickwork and chimney mortar detailing',
+    image: gallery2,
+    imageAlt: 'Close-up of traditional red brickwork and mortar joints',
     hotspot: { x: 18, y: 54 },
     stages: [
       {
         stage: 'Before',
         caption: 'Weathered mortar joints and damaged face bricks assessed on elevation.',
-        src: hero5,
-        alt: 'Traditional London brick facade prior to repointing',
+        src: gallery2,
+        alt: 'Close-up of red brickwork and weathered mortar joints',
+        objectPosition: 'center center',
       },
       {
         stage: 'During',
         caption: 'Careful raking out and brick-for-brick replacement with lime mortar.',
-        src: hero2,
-        alt: 'Brickwork and mortar joint detail',
+        src: svcBrickClean,
+        alt: 'Clean restored brick wall facade in warm sunlight',
+        objectPosition: 'center center',
       },
       {
         stage: 'After',
         caption: 'Tidy, breathable brick facade restored in keeping with neighbouring terraces.',
         src: '/images/hero/Hero%20image%201.webp',
         alt: 'Restored Victorian red brick residential facade',
+        objectPosition: 'center center',
       },
     ],
   },
@@ -147,21 +156,24 @@ export const HOUSE_PROJECTS: HouseProject[] = [
     stages: [
       {
         stage: 'Before',
-        caption: 'Protecting floors and preparing worn walls, ceilings and cornices.',
+        caption: 'Preparing walls, ceilings and cornices prior to plaster skimming.',
         src: hero4,
-        alt: 'Interior wall preparation prior to decorating',
+        alt: 'Craftsman on scaffolding preparing wall and ceiling plaster',
+        objectPosition: 'center 35%',
       },
       {
         stage: 'During',
-        caption: 'Skimming plaster surfaces and cutting in crisp wall and woodwork coats.',
-        src: '/images/hero/Hero%20image%203.webp',
-        alt: 'Craftsman finishing interior cornicing and walls',
+        caption: 'Applying smooth coats across walls, coving and woodwork.',
+        src: svcPlasteringRoller,
+        alt: 'Decorator using a paint roller and tray in a refurbished room',
+        objectPosition: 'center 35%',
       },
       {
         stage: 'After',
         caption: 'Calm, even interior walls and freshly painted period panelling.',
         src: gallery5,
         alt: 'Newly decorated period living room interior',
+        objectPosition: 'center center',
       },
     ],
   },
@@ -181,19 +193,22 @@ export const HOUSE_PROJECTS: HouseProject[] = [
         stage: 'Before',
         caption: 'Assessing rear elevation access, drainage and brick tie-in lines.',
         src: hero5,
-        alt: 'Period London property rear and exterior context',
+        alt: 'Period London property exterior context',
+        objectPosition: 'center 60%',
       },
       {
         stage: 'During',
         caption: 'Brickwork shell, roofing tie-in, first-fix joinery and plastering.',
         src: gallery6,
         alt: 'Carpentry and joinery bench work during build',
+        objectPosition: 'center center',
       },
       {
         stage: 'After',
         caption: 'Light-filled kitchen-dining extension finished to a clean standard.',
         src: '/images/hero/Hero%20image%202.webp',
         alt: 'Completed rear kitchen extension interior',
+        objectPosition: 'center center',
       },
     ],
   },

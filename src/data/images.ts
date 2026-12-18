@@ -1,12 +1,16 @@
-import hero2 from '../assets/images/hero/hero-2-brickwork.jpg';
+import hero3 from '../assets/images/hero/hero-3-period-interior.jpg';
 import hero4 from '../assets/images/hero/hero-4-craftsman-painting.jpg';
 import hero5 from '../assets/images/hero/hero-5-traditional-exterior.jpg';
 
+import svcRefurbishment from '../assets/images/services/service-refurbishment.jpg';
 import svcExtensions from '../assets/images/services/service-extensions.jpg';
+import svcPlasteringRoller from '../assets/images/services/service-plastering.jpg';
+import svcBrickClean from '../assets/images/services/brick-repointing-clean.jpg';
 import svcRoofingCarpentry from '../assets/images/services/service-roofing-carpentry.jpg';
 
 import whyTownhouse from '../assets/images/why/why-townhouse.jpg';
 
+import gallery2 from '../assets/images/gallery/gallery-2-repointing.jpg';
 import gallery4 from '../assets/images/gallery/gallery-4-front-door-windows.jpg';
 import gallery5 from '../assets/images/gallery/gallery-5-interior-redecoration.jpg';
 import gallery6 from '../assets/images/gallery/gallery-6-carpentry-joinery.jpg';
@@ -47,32 +51,58 @@ export const HERO_IMAGES: ImageAsset[] = [
   },
 ];
 
+// Used by 3 large Service Groups & 6 Trade Panels (all distinct, zero sky-heavy crops)
 export const SERVICE_IMAGES: Record<string, ImageAsset> = {
-  refurbishment: {
-    src: gallery5,
-    alt: 'Refurbished period living room with wall panelling, fireplace and crisp finishes',
+  // Group 1: Repair and Restore
+  groupBrickwork: {
+    src: gallery2,
+    alt: 'Close-up of traditional red brickwork and breathable mortar joints',
     objectPosition: 'center center',
   },
-  extensions: {
+  // Group 2: Refurbish
+  groupRefurbishment: {
+    src: svcRefurbishment,
+    alt: 'Refurbished living room with natural light, fireplace and timber-framed glazing',
+    objectPosition: 'center center',
+  },
+  // Group 3: Extend and Convert
+  groupExtensions: {
     src: '/images/hero/Hero%20image%202.webp',
     alt: 'Bright rear kitchen and dining extension with skylight and sliding doors',
     objectPosition: 'center center',
   },
-  bricklaying: {
-    src: hero2,
-    alt: 'Traditional London red brick residential facade and chimney masonry',
-    objectPosition: 'center 72%',
-  },
-  plastering: {
-    src: hero4,
-    alt: 'Craftsman preparing and finishing smooth interior plaster walls',
-    objectPosition: 'center 35%',
-  },
-  decorating: {
-    src: '/images/hero/Hero%20image%203.webp',
-    alt: 'Craftsman decorating a period reception room with sash windows and cornicing',
+
+  // Trade Panel 01: Property Refurbishment (distinct from Group 2 & Projects)
+  refurbishment: {
+    src: gallery5,
+    alt: 'Refurbished period living room with wood panelling and marble fireplace',
     objectPosition: 'center center',
   },
+  // Trade Panel 02: Extensions & Garage Conversions
+  extensions: {
+    src: svcExtensions,
+    alt: 'Open-plan kitchen refurbishment with oak joinery and island',
+    objectPosition: 'center center',
+  },
+  // Trade Panel 03: Exterior Repairs & Repointing (zero sky)
+  bricklaying: {
+    src: svcBrickClean,
+    alt: 'Traditional London brick wall facade and mortar joints in warm sunlight',
+    objectPosition: 'center center',
+  },
+  // Trade Panel 04: Plastering (craftsman on scaffolding finishing wall/ceiling)
+  plastering: {
+    src: hero4,
+    alt: 'Craftsman on scaffolding preparing and smoothing interior plaster wall and ceiling',
+    objectPosition: 'center 35%',
+  },
+  // Trade Panel 05: Painting & Decorating (decorator with roller and tray)
+  decorating: {
+    src: svcPlasteringRoller,
+    alt: 'Decorator using a paint roller and tray inside a refurbished room',
+    objectPosition: 'center 35%',
+  },
+  // Trade Panel 06: Roofing, Guttering & Carpentry
   roofingCarpentry: {
     src: '/images/hero/Hero%20image%204.webp',
     alt: 'Roofer repairing slate roof tiles and guttering on a Victorian London terrace',
@@ -99,9 +129,9 @@ export const GALLERY_IMAGES: Record<string, ImageAsset> = {
     objectPosition: 'center 62%',
   },
   repointing: {
-    src: hero2,
-    alt: 'Traditional London red brickwork and chimney mortar detailing',
-    objectPosition: 'center 72%',
+    src: gallery2,
+    alt: 'Close-up of traditional red brick wall and lime mortar joints',
+    objectPosition: 'center center',
   },
   roofGuttering: {
     src: svcRoofingCarpentry,
@@ -114,8 +144,8 @@ export const GALLERY_IMAGES: Record<string, ImageAsset> = {
     objectPosition: 'center center',
   },
   interiorRedecoration: {
-    src: svcExtensions,
-    alt: 'Refurbished interior kitchen and dining space with bespoke timber joinery',
+    src: hero3,
+    alt: 'Refurbished reception room with coffered ceiling, fireplace and tall windows',
     objectPosition: 'center center',
   },
   carpentryJoinery: {

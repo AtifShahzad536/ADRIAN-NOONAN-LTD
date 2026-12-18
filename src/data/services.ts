@@ -35,7 +35,7 @@ export const SERVICE_GROUPS: ServiceGroup[] = [
     ],
     moreDetail:
       'Older North London brickwork and roofs require sympathetic maintenance—matching mortar mixes, replacing spalled bricks cleanly, and keeping rainwater goods and timber joinery sound.',
-    image: SERVICE_IMAGES.bricklaying,
+    image: SERVICE_IMAGES.groupBrickwork,
   },
   {
     id: 'refurbish',
@@ -51,7 +51,7 @@ export const SERVICE_GROUPS: ServiceGroup[] = [
     ],
     moreDetail:
       'Every refurbishment is coordinated personally by Adrian—preparing walls properly, retaining period architectural details and leaving rooms clean and ready to live in.',
-    image: SERVICE_IMAGES.refurbishment,
+    image: SERVICE_IMAGES.groupRefurbishment,
   },
   {
     id: 'extend-and-convert',
@@ -67,7 +67,7 @@ export const SERVICE_GROUPS: ServiceGroup[] = [
     ],
     moreDetail:
       'We manage structural alterations, brickwork tie-ins and internal finishing with a small, reliable team so the new space feels integrated with the rest of your home.',
-    image: SERVICE_IMAGES.extensions,
+    image: SERVICE_IMAGES.groupExtensions,
   },
 ];
 
