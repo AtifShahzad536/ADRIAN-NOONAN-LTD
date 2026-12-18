@@ -298,12 +298,19 @@
 
 @media (max-width: 960px) {
   .portfolio-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 28px;
+  }
+
+  .portfolio-sticky-col,
+  .portfolio-cases {
+    min-width: 0;
   }
 
   .portfolio-sticky-panel {
     position: static;
+    width: 100%;
+    max-width: 100%;
   }
 }
 

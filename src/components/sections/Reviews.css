@@ -226,16 +226,23 @@
 
 @media (max-width: 960px) {
   .reviews-layout {
-    grid-template-columns: 1fr;
-    gap: 36px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
   }
 
   .reviews-summary {
     position: static;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .reviews-themes {
+    min-width: 0;
   }
 
   .reviews-trust-bar {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .reviews-trust-bar__item {
@@ -251,11 +258,24 @@
 
 @media (max-width: 560px) {
   .reviews-summary {
-    padding: 28px 20px;
+    padding: 24px 18px;
+  }
+
+  .reviews-summary__metrics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .reviews-metric__value {
+    font-size: 1.3rem;
+  }
+
+  .reviews-metric__label {
+    font-size: 11.5px;
   }
 
   .review-row {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 10px;
     padding: 22px 10px;
   }

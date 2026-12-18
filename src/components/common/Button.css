@@ -91,3 +91,14 @@
 .btn:active {
   transform: translateY(1px);
 }
+
+@media (max-width: 640px) {
+  .btn {
+    white-space: normal;
+    line-height: 1.35;
+  }
+
+  .btn--full {
+    padding-inline: 16px;
+  }
+}

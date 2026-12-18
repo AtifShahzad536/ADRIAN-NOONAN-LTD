@@ -19,6 +19,6 @@
 
   /* Leave comfortable breathing room for sticky mobile action bar */
   body {
-    padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+    padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px));
   }
 }

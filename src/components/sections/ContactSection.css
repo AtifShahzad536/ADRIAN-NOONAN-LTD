@@ -99,7 +99,12 @@ a.contact-detail-card:hover {
 
 @media (max-width: 960px) {
   .contact-grid {
-    grid-template-columns: 1fr;
-    gap: 40px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .contact-info,
+  .contact-form-col {
+    min-width: 0;
   }
 }
