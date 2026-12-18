@@ -1,9 +1,9 @@
 .hero-slider {
   position: relative;
   width: 100%;
-  height: clamp(540px, 85vh, 860px);
+  height: clamp(540px, 85vh, 840px);
   overflow: hidden;
-  background-color: var(--color-navy-deep);
+  background-color: #2B211C;
 }
 
 .hero-slider__track {
@@ -12,51 +12,19 @@
   height: 100%;
 }
 
-@keyframes heroReveal {
-  0% {
-    clip-path: inset(0 0 0 100%);
-    opacity: 0.92;
-  }
-  100% {
-    clip-path: inset(0 0 0 0);
-    opacity: 1;
-  }
-}
-
-@keyframes heroParallaxZoom {
-  0% {
-    transform: scale(1.09);
-  }
-  100% {
-    transform: scale(1.01);
-  }
-}
-
 .hero-slider__slide {
   position: absolute;
   inset: 0;
   opacity: 0;
   z-index: 0;
+  transition: opacity 950ms cubic-bezier(0.22, 1, 0.36, 1);
   pointer-events: none;
-}
-
-.hero-slider__slide.is-prev {
-  opacity: 1;
-  z-index: 1;
-}
-
-.hero-slider__slide.is-prev img {
-  transform: scale(1.03);
-  filter: brightness(0.86);
-  transition: transform 1100ms cubic-bezier(0.22, 1, 0.36, 1),
-    filter 1100ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .hero-slider__slide.is-active {
   opacity: 1;
   pointer-events: auto;
-  z-index: 2;
-  animation: heroReveal 1150ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  z-index: 1;
 }
 
 .hero-slider__slide img {
@@ -67,42 +35,38 @@
 }
 
 .hero-slider__slide.is-active img {
-  animation: heroParallaxZoom 6.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation: heroZoom 7.5s ease-out forwards;
 }
 
-@keyframes notchDrop {
+@keyframes captionFade {
   0% {
     opacity: 0;
-    transform: translateX(-50%) translateY(-100%) scaleX(0.84);
+    transform: translateY(6px);
   }
   100% {
     opacity: 1;
-    transform: translateX(-50%) translateY(0) scaleX(1);
+    transform: translateY(0);
   }
 }
 
-.hero-slider__notch {
+.hero-slider__caption {
   position: absolute;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 4;
+  left: 28px;
+  bottom: 24px;
+  z-index: 3;
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 10px 22px 11px;
-  background-color: #2B211C;
-  border: 1px solid rgba(217, 207, 192, 0.24);
-  border-top: none;
-  border-radius: 0 0 14px 14px;
-  box-shadow: 0 8px 24px rgba(18, 14, 12, 0.28);
+  padding: 9px 16px;
+  background-color: rgba(43, 33, 28, 0.84);
+  border: 1px solid rgba(217, 207, 192, 0.28);
+  border-radius: 2px;
   pointer-events: none;
   white-space: nowrap;
-  transform-origin: top center;
-  animation: notchDrop 520ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation: captionFade 480ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
-.hero-slider__notch-dot {
+.hero-slider__caption-dot {
   width: 8px;
   height: 8px;
   background-color: #8A3324;
@@ -110,11 +74,11 @@
   flex-shrink: 0;
 }
 
-.hero-slider__notch-text {
+.hero-slider__caption-text {
   font-family: var(--font-heading);
   font-size: 14px;
   font-weight: 500;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
   color: #F6F3EE;
 }
 
@@ -128,16 +92,16 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background-color: rgba(23, 43, 58, 0.52);
+  background-color: rgba(43, 33, 28, 0.56);
   color: var(--color-white);
   border: 1px solid rgba(255, 255, 255, 0.25);
-  border-radius: var(--radius);
+  border-radius: 2px;
   cursor: pointer;
   transition: background-color var(--transition-base), border-color var(--transition-base);
 }
 
 .hero-slider__control:hover {
-  background-color: rgba(23, 43, 58, 0.85);
+  background-color: rgba(43, 33, 28, 0.88);
   border-color: rgba(255, 255, 255, 0.5);
 }
 
@@ -159,8 +123,8 @@
   align-items: center;
   gap: 8px;
   padding: 7px 12px;
-  background-color: rgba(19, 25, 22, 0.42);
-  border-radius: var(--radius);
+  background-color: rgba(24, 18, 15, 0.48);
+  border-radius: 2px;
 }
 
 .hero-slider__indicator {
@@ -169,7 +133,7 @@
   padding: 0;
   border: 0;
   background-color: rgba(247, 245, 240, 0.45);
-  border-radius: var(--radius);
+  border-radius: 2px;
   cursor: pointer;
   transition: background-color var(--transition-base), width var(--transition-base);
 }
@@ -184,12 +148,13 @@
     height: clamp(380px, 70vh, 540px);
   }
 
-  .hero-slider__notch {
-    padding: 8px 16px 9px;
-    gap: 8px;
+  .hero-slider__caption {
+    left: 14px;
+    bottom: 14px;
+    padding: 7px 12px;
   }
 
-  .hero-slider__notch-text {
+  .hero-slider__caption-text {
     font-size: 12.5px;
   }
 
@@ -208,13 +173,8 @@
 
   .hero-slider__indicators {
     bottom: 14px;
-  }
-
-  .hero-slider__indicator {
-    width: 20px;
-  }
-
-  .hero-slider__indicator.is-active {
-    width: 30px;
+    left: auto;
+    right: 14px;
+    transform: none;
   }
 }

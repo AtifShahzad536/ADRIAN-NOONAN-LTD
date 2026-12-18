@@ -1,15 +1,13 @@
-import svcRefurbishment from '../assets/images/services/service-refurbishment.jpg';
+import hero2 from '../assets/images/hero/hero-2-brickwork.jpg';
+import hero3 from '../assets/images/hero/hero-3-period-interior.jpg';
+import hero4 from '../assets/images/hero/hero-4-craftsman-painting.jpg';
+import hero5 from '../assets/images/hero/hero-5-traditional-exterior.jpg';
+
 import svcExtensions from '../assets/images/services/service-extensions.jpg';
-import svcBricklaying from '../assets/images/services/service-bricklaying.jpg';
-import svcPlastering from '../assets/images/services/service-plastering.jpg';
-import svcDecorating from '../assets/images/services/service-decorating.jpg';
 import svcRoofingCarpentry from '../assets/images/services/service-roofing-carpentry.jpg';
 
 import whyTownhouse from '../assets/images/why/why-townhouse.jpg';
 
-import gallery1 from '../assets/images/gallery/gallery-1-victorian-exterior.jpg';
-import gallery2 from '../assets/images/gallery/gallery-2-repointing.jpg';
-import gallery3 from '../assets/images/gallery/gallery-3-roof-guttering.jpg';
 import gallery4 from '../assets/images/gallery/gallery-4-front-door-windows.jpg';
 import gallery5 from '../assets/images/gallery/gallery-5-interior-redecoration.jpg';
 import gallery6 from '../assets/images/gallery/gallery-6-carpentry-joinery.jpg';
@@ -52,35 +50,41 @@ export const HERO_IMAGES: ImageAsset[] = [
 
 export const SERVICE_IMAGES: Record<string, ImageAsset> = {
   refurbishment: {
-    src: svcRefurbishment,
-    alt: 'Refurbished period living room with natural light, fireplace and traditional proportions',
+    src: gallery5,
+    alt: 'Refurbished period living room with wall panelling, fireplace and crisp finishes',
     objectPosition: 'center center',
   },
   extensions: {
-    src: svcExtensions,
-    alt: 'Refurbished kitchen and living space with bespoke timber joinery and bright architectural layout',
+    src: '/images/hero/Hero%20image%202.webp',
+    alt: 'Bright rear kitchen and dining extension with skylight and sliding doors',
     objectPosition: 'center center',
   },
   bricklaying: {
-    src: svcBricklaying,
-    alt: 'Close-up of traditional weathered red brickwork and mortar joints',
-    objectPosition: 'center center',
+    src: hero2,
+    alt: 'Traditional London red brick residential facade and chimney masonry',
+    objectPosition: 'center 40%',
   },
   plastering: {
-    src: svcPlastering,
-    alt: 'Smooth interior wall preparation and finishing during refurbishment work',
+    src: hero4,
+    alt: 'Craftsman preparing and finishing smooth interior plaster walls',
     objectPosition: 'center 35%',
   },
   decorating: {
-    src: svcDecorating,
-    alt: 'Interior painting and decorating tools prepared for crisp wall and woodwork finishes',
+    src: '/images/hero/Hero%20image%203.webp',
+    alt: 'Craftsman decorating a period reception room with sash windows and cornicing',
     objectPosition: 'center center',
   },
   roofingCarpentry: {
-    src: svcRoofingCarpentry,
-    alt: 'Traditional slate roof tiles and pitched roof detail',
+    src: '/images/hero/Hero%20image%204.webp',
+    alt: 'Roofer repairing slate roof tiles and guttering on a Victorian London terrace',
     objectPosition: 'center center',
   },
+};
+
+export const INTRO_IMAGE: ImageAsset = {
+  src: hero3,
+  alt: 'Refurbished period living room featuring a marble fireplace and tall sash windows',
+  objectPosition: 'center center',
 };
 
 export const WHY_CHOOSE_IMAGE: ImageAsset = {
@@ -91,18 +95,18 @@ export const WHY_CHOOSE_IMAGE: ImageAsset = {
 
 export const GALLERY_IMAGES: Record<string, ImageAsset> = {
   victorianExterior: {
-    src: gallery1,
-    alt: 'Traditional London roofline and upper-storey masonry facade',
+    src: hero5,
+    alt: 'Traditional London townhouse exterior with classic brickwork and window proportions',
     objectPosition: 'center center',
   },
   repointing: {
-    src: gallery2,
-    alt: 'Detailed traditional brick wall and mortar joint masonry',
-    objectPosition: 'center center',
+    src: hero2,
+    alt: 'Traditional London red brickwork and chimney mortar detailing',
+    objectPosition: 'center 40%',
   },
   roofGuttering: {
-    src: gallery3,
-    alt: 'Skilled craftsman carrying out detailed timber and structural repair work',
+    src: svcRoofingCarpentry,
+    alt: 'Traditional pitched slate roof tiles and ridge weatherproofing',
     objectPosition: 'center center',
   },
   frontDoorWindows: {
@@ -111,13 +115,13 @@ export const GALLERY_IMAGES: Record<string, ImageAsset> = {
     objectPosition: 'center center',
   },
   interiorRedecoration: {
-    src: gallery5,
-    alt: 'Calm, newly decorated period interior with wall panelling and fireplace',
+    src: svcExtensions,
+    alt: 'Refurbished interior kitchen and dining space with bespoke timber joinery',
     objectPosition: 'center center',
   },
   carpentryJoinery: {
     src: gallery6,
-    alt: 'Traditional woodworking hand tools and planes on a joiner workbench',
+    alt: 'Traditional woodworking hand planes and joinery tools on a timber bench',
     objectPosition: 'center center',
   },
 };

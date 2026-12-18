@@ -1,8 +1,7 @@
 import React from 'react';
 import { BrickWall, PaintRoller, ArrowRight } from 'lucide-react';
 import { BUSINESS_INFO } from '../../data/business';
-import svcBricklaying from '../../assets/images/services/service-bricklaying.jpg';
-import heroPainting from '../../assets/images/hero/hero-4-craftsman-painting.jpg';
+import heroBrickwork from '../../assets/images/hero/hero-2-brickwork.jpg';
 import { scrollToSection } from '../../utils/scroll';
 import { useReveal } from '../../hooks/useReveal';
 import { RatingStars } from '../common/RatingStars';
@@ -18,7 +17,7 @@ export const About: React.FC = () => {
         <div className="about-split-media">
           <figure className="about-diag about-diag--first">
             <img
-              src={svcBricklaying}
+              src={heroBrickwork}
               alt="Traditional London bricklaying and mortar repointing work"
               loading="lazy"
               decoding="async"
@@ -37,8 +36,8 @@ export const About: React.FC = () => {
 
           <figure className="about-diag about-diag--second">
             <img
-              src={heroPainting}
-              alt="Craftsman rolling fresh paint onto an interior period wall"
+              src="/images/hero/Hero%20image%203.webp"
+              alt="Craftsman plastering and painting a period reception room"
               loading="lazy"
               decoding="async"
               className="about-diag__img"

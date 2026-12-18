@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
-import { ArrowRight, Info } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import {
   HOUSE_PROJECTS,
-  PROJECTS_DISCLAIMER,
   type ProjectPartId,
 } from '../../data/projects';
 import { useReveal } from '../../hooks/useReveal';
@@ -197,11 +196,6 @@ export const ProjectsShowcase: React.FC<ProjectsShowcaseProps> = ({
                   </button>
                 );
               })}
-            </div>
-
-            <div className="blueprint-caption">
-              <Info size={14} strokeWidth={1.6} aria-hidden="true" />
-              <span>{PROJECTS_DISCLAIMER}</span>
             </div>
           </div>
 

@@ -1,7 +1,7 @@
 import React from 'react';
 import { Phone, ArrowRight, Check } from 'lucide-react';
 import { BUSINESS_INFO } from '../../data/business';
-import { SERVICE_IMAGES } from '../../data/images';
+import { INTRO_IMAGE } from '../../data/images';
 import { scrollToSection } from '../../utils/scroll';
 import { useReveal } from '../../hooks/useReveal';
 import { Container } from '../common/Container';
@@ -67,9 +67,9 @@ export const Introduction: React.FC = () => {
 
           <div className="introduction__media">
             <ImageFrame
-              src={SERVICE_IMAGES.refurbishment.src}
-              alt={SERVICE_IMAGES.refurbishment.alt}
-              objectPosition={SERVICE_IMAGES.refurbishment.objectPosition}
+              src={INTRO_IMAGE.src}
+              alt={INTRO_IMAGE.alt}
+              objectPosition={INTRO_IMAGE.objectPosition}
               aspectRatio="4 / 5"
               eager
               className="introduction__frame"

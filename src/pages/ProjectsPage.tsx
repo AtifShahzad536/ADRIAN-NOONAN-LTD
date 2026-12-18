@@ -1,11 +1,9 @@
 import React, { useState } from 'react';
-import { ArrowLeft, Info } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
 import {
   HOUSE_PROJECTS,
-  PROJECTS_DISCLAIMER,
   type ProjectPartId,
 } from '../data/projects';
-import { HeroSlider } from '../components/sections/HeroSlider';
 import { TrustStrip } from '../components/sections/TrustStrip';
 import { ProjectsShowcase } from '../components/sections/ProjectsShowcase';
 import { ContactSection } from '../components/sections/ContactSection';
@@ -35,14 +33,8 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
 
   return (
     <div className="projects-page">
-      {/* Full-width Hero Image Slider (Zero Text) */}
-      <HeroSlider />
-
-      {/* Trust Strip directly under hero */}
-      <TrustStrip />
-
-      {/* Editorial Page Header */}
-      <section className="section projects-page-intro">
+      {/* Editorial Page Header (opens directly at Projects heading) */}
+      <section id="projects-page-heading" className="section projects-page-intro">
         <Container>
           <div className="projects-page-intro__top">
             <button
@@ -56,17 +48,15 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
           </div>
 
           <SectionHeading
-            eyebrow="Portfolio & Scope Examples"
+            eyebrow="Projects & Scope"
             title="Refurbishment, brickwork and extensions across North London."
             subtitle="Explore how Adrian Noonan Ltd approaches Victorian terraces, lime mortar repointing, plastering, roofing and rear extensions."
           />
-
-          <div className="projects-page-disclaimer" role="note">
-            <Info size={16} strokeWidth={1.75} aria-hidden="true" />
-            <p>{PROJECTS_DISCLAIMER}</p>
-          </div>
         </Container>
       </section>
+
+      {/* Trust Strip */}
+      <TrustStrip />
 
       {/* Interactive House Cutaway Concept */}
       <ProjectsShowcase
@@ -125,10 +115,6 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
                     ))}
                   </ul>
                 </div>
-
-                <p className="portfolio-sticky-note">
-                  Representative example — replace with verified company project photography prior to launch.
-                </p>
               </div>
             </aside>
 

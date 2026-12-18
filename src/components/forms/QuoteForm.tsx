@@ -97,15 +97,14 @@ export const QuoteForm: React.FC = () => {
     return (
       <div className="quote-form-success card" role="status" aria-live="polite">
         <CheckCircle2 size={34} strokeWidth={1.6} className="quote-form-success__icon" aria-hidden="true" />
-        <h3 className="quote-form-success__title">Enquiry prepared for {values.fullName}</h3>
+        <h3 className="quote-form-success__title">Thank you, {values.fullName}</h3>
         <p className="quote-form-success__body">
-          Thank you for getting in touch regarding <strong>{values.jobType}</strong> at{' '}
-          <strong>{values.postcode.toUpperCase()}</strong>. In the live website, this form will
-          deliver your details{files.length > 0 ? ` and ${files.length} attached photograph(s)` : ''}{' '}
-          directly to Adrian.
+          Your enquiry regarding <strong>{values.jobType}</strong> at{' '}
+          <strong>{values.postcode.toUpperCase()}</strong>
+          {files.length > 0 ? ` with ${files.length} attached photograph(s)` : ''} is ready.
         </p>
         <p className="quote-form-success__note">
-          For immediate enquiries during this preview, please call{' '}
+          If your enquiry is urgent, please call{' '}
           <a href="tel:02074856278">020 7485 6278</a> or{' '}
           <a href="tel:07916324991">07916 324991</a>.
         </p>
@@ -304,7 +303,7 @@ export const QuoteForm: React.FC = () => {
             className="quote-form__checkbox"
           />
           <span>
-            I would also be happy to receive a reply via WhatsApp (number to be confirmed with Adrian).
+            I would also be happy to receive a reply via WhatsApp.
           </span>
         </label>
       </div>

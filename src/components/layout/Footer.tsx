@@ -55,7 +55,7 @@ export const Footer: React.FC = () => {
               {BUSINESS_INFO.areas.locations.map((area) => (
                 <li key={area.id} className="site-footer__area-item">
                   {area.name}
-                  {area.isBase ? ' (NW5 Base)' : ' (to confirm)'}
+                  {area.isBase ? ' (NW5 Base)' : ''}
                 </li>
               ))}
             </ul>

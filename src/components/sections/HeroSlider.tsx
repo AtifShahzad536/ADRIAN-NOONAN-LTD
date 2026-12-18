@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { HERO_IMAGES } from '../../data/images';
 import { useSlider } from '../../hooks/useSlider';
@@ -7,7 +7,6 @@ import './HeroSlider.css';
 export const HeroSlider: React.FC = () => {
   const {
     activeIndex,
-    prevIndex,
     setIsPaused,
     next,
     prev,
@@ -15,6 +14,13 @@ export const HeroSlider: React.FC = () => {
     onTouchStart,
     onTouchEnd,
   } = useSlider({ total: HERO_IMAGES.length, intervalMs: 5800 });
+
+  useEffect(() => {
+    HERO_IMAGES.forEach((img) => {
+      const preloader = new Image();
+      preloader.src = img.src;
+    });
+  }, []);
 
   const activeCaption = HERO_IMAGES[activeIndex]?.caption;
 
@@ -31,19 +37,16 @@ export const HeroSlider: React.FC = () => {
       <div className="hero-slider__track">
         {HERO_IMAGES.map((image, index) => {
           const isActive = index === activeIndex;
-          const isPrev = index === prevIndex && index !== activeIndex;
           return (
             <div
               key={image.src}
-              className={`hero-slider__slide ${isActive ? 'is-active' : ''} ${
-                isPrev ? 'is-prev' : ''
-              }`}
+              className={`hero-slider__slide ${isActive ? 'is-active' : ''}`}
               aria-hidden={!isActive}
             >
               <img
                 src={image.src}
                 alt={image.alt}
-                loading={index === 0 ? 'eager' : 'lazy'}
+                loading="eager"
                 decoding="async"
                 style={{ objectPosition: image.objectPosition || 'center center' }}
               />
@@ -53,13 +56,9 @@ export const HeroSlider: React.FC = () => {
       </div>
 
       {activeCaption && (
-        <div
-          key={activeIndex}
-          className="hero-slider__notch"
-          aria-live="polite"
-        >
-          <span className="hero-slider__notch-dot" aria-hidden="true" />
-          <span className="hero-slider__notch-text">{activeCaption}</span>
+        <div key={activeIndex} className="hero-slider__caption" aria-live="polite">
+          <span className="hero-slider__caption-dot" aria-hidden="true" />
+          <span className="hero-slider__caption-text">{activeCaption}</span>
         </div>
       )}
 

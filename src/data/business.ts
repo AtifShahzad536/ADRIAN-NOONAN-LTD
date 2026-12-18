@@ -68,7 +68,7 @@ export const BUSINESS_INFO = {
         isBase: false,
       },
     ],
-    note: 'Final areas to be confirmed by Adrian.',
+    note: 'Please get in touch to check coverage for your street.',
   },
 } as const;
 

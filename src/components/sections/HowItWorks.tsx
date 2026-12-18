@@ -2,7 +2,6 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Check } from 'lucide-react';
 import { HOW_IT_WORKS_STAGES } from '../../data/business';
 import hero3 from '../../assets/images/hero/hero-3-period-interior.jpg';
-import hero5 from '../../assets/images/hero/hero-5-traditional-exterior.jpg';
 import whyTownhouse from '../../assets/images/why/why-townhouse.jpg';
 import gallery6 from '../../assets/images/gallery/gallery-6-carpentry-joinery.jpg';
 import { Container } from '../common/Container';
@@ -11,7 +10,7 @@ import './HowItWorks.css';
 
 const STAGE_IMAGES = [
   {
-    src: hero5,
+    src: '/images/hero/Hero%20image%201.webp',
     alt: 'Traditional London period property exterior for initial building enquiry',
     objectPosition: 'center center',
   },

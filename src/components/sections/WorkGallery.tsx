@@ -1,6 +1,5 @@
 import React from 'react';
-import { Info } from 'lucide-react';
-import { WORK_GALLERY_ITEMS, WORK_GALLERY_DISCLAIMER } from '../../data/gallery';
+import { WORK_GALLERY_ITEMS } from '../../data/gallery';
 import { useReveal } from '../../hooks/useReveal';
 import { Container } from '../common/Container';
 import { SectionHeading } from '../common/SectionHeading';
@@ -16,7 +15,7 @@ export const WorkGallery: React.FC = () => {
           <SectionHeading
             eyebrow="Types of Work"
             title="Craftsmanship across every detail."
-            subtitle="Examples of the types of building, masonry, roofing and interior work we undertake across North London."
+            subtitle="Examples of the building, masonry, roofing and interior work we undertake across North London."
           />
         </div>
 
@@ -41,11 +40,6 @@ export const WorkGallery: React.FC = () => {
               </figcaption>
             </figure>
           ))}
-        </div>
-
-        <div className="work-gallery__disclaimer" role="note">
-          <Info size={16} strokeWidth={1.75} aria-hidden="true" />
-          <p>{WORK_GALLERY_DISCLAIMER}</p>
         </div>
       </Container>
     </section>

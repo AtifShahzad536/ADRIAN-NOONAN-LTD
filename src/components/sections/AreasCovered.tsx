@@ -1,11 +1,9 @@
 import React, { useState } from 'react';
 import { Phone } from 'lucide-react';
 import { BUSINESS_INFO } from '../../data/business';
-import hero1 from '../../assets/images/hero/hero-1-victorian-terrace.jpg';
 import hero2 from '../../assets/images/hero/hero-2-brickwork.jpg';
 import hero5 from '../../assets/images/hero/hero-5-traditional-exterior.jpg';
 import whyTownhouse from '../../assets/images/why/why-townhouse.jpg';
-import svcExtensions from '../../assets/images/services/service-extensions.jpg';
 import svcRoofing from '../../assets/images/services/service-roofing-carpentry.jpg';
 import { useReveal } from '../../hooks/useReveal';
 import { Container } from '../common/Container';
@@ -13,9 +11,9 @@ import { Button } from '../common/Button';
 import './AreasCovered.css';
 
 const STOP_IMAGES: Record<string, string> = {
-  'kentish-town': hero1,
+  'kentish-town': '/images/hero/Hero%20image%201.webp',
   'dartmouth-park': hero5,
-  'tufnell-park': svcExtensions,
+  'tufnell-park': '/images/hero/Hero%20image%202.webp',
   'camden': hero2,
   'hampstead': whyTownhouse,
   'highgate': svcRoofing,
@@ -28,7 +26,7 @@ export const AreasCovered: React.FC = () => {
   return (
     <section id="areas" className="areas-journey-section">
       <img
-        src={hero1}
+        src="/images/hero/Hero%20image%201.webp"
         alt="Victorian terraced street in North London"
         loading="lazy"
         decoding="async"
@@ -73,7 +71,7 @@ export const AreasCovered: React.FC = () => {
                     {/* Expanded photo preview card above stop on desktop / inline on mobile */}
                     <div className="street-stop__card" aria-hidden={!isActive}>
                       <img
-                        src={STOP_IMAGES[loc.id] || hero1}
+                        src={STOP_IMAGES[loc.id] || '/images/hero/Hero%20image%201.webp'}
                         alt={`${loc.name} — ${loc.subtitle}`}
                         loading="lazy"
                         decoding="async"
