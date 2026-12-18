@@ -33,8 +33,9 @@ export const Reviews: React.FC = () => {
               <RatingStars rating={4.8} size={18} color="#8A3324" />
 
               <p className="reviews-summary__count">
-                Based on <strong>{BUSINESS_INFO.trust.reviewCount} verified reviews</strong> on
-                Which? Trusted Traders
+                Based on{' '}
+                <strong>{BUSINESS_INFO.trust.reviewCount} verified reviews</strong>{' '}
+                on Which? Trusted Traders
               </p>
 
               <div className="reviews-summary__metrics">

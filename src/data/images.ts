@@ -1,5 +1,4 @@
 import hero2 from '../assets/images/hero/hero-2-brickwork.jpg';
-import hero3 from '../assets/images/hero/hero-3-period-interior.jpg';
 import hero4 from '../assets/images/hero/hero-4-craftsman-painting.jpg';
 import hero5 from '../assets/images/hero/hero-5-traditional-exterior.jpg';
 
@@ -62,7 +61,7 @@ export const SERVICE_IMAGES: Record<string, ImageAsset> = {
   bricklaying: {
     src: hero2,
     alt: 'Traditional London red brick residential facade and chimney masonry',
-    objectPosition: 'center 40%',
+    objectPosition: 'center 72%',
   },
   plastering: {
     src: hero4,
@@ -77,32 +76,32 @@ export const SERVICE_IMAGES: Record<string, ImageAsset> = {
   roofingCarpentry: {
     src: '/images/hero/Hero%20image%204.webp',
     alt: 'Roofer repairing slate roof tiles and guttering on a Victorian London terrace',
-    objectPosition: 'center center',
+    objectPosition: 'center 40%',
   },
 };
 
 export const INTRO_IMAGE: ImageAsset = {
-  src: hero3,
-  alt: 'Refurbished period living room featuring a marble fireplace and tall sash windows',
-  objectPosition: 'center center',
+  src: whyTownhouse,
+  alt: 'Traditional London brick terraced houses with classic facades and wrought-iron balconies',
+  objectPosition: 'center 62%',
 };
 
 export const WHY_CHOOSE_IMAGE: ImageAsset = {
   src: whyTownhouse,
   alt: 'London period townhouses with classic brick facades and wrought-iron balconies',
-  objectPosition: 'center center',
+  objectPosition: 'center 62%',
 };
 
 export const GALLERY_IMAGES: Record<string, ImageAsset> = {
   victorianExterior: {
     src: hero5,
     alt: 'Traditional London townhouse exterior with classic brickwork and window proportions',
-    objectPosition: 'center center',
+    objectPosition: 'center 62%',
   },
   repointing: {
     src: hero2,
     alt: 'Traditional London red brickwork and chimney mortar detailing',
-    objectPosition: 'center 40%',
+    objectPosition: 'center 72%',
   },
   roofGuttering: {
     src: svcRoofingCarpentry,

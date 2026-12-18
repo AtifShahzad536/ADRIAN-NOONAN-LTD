@@ -142,6 +142,7 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
                             alt={stage.alt}
                             loading="lazy"
                             decoding="async"
+                            style={{ objectPosition: stage.objectPosition || 'center 60%' }}
                           />
                           <span className="portfolio-stage__badge">{stage.stage}</span>
                         </div>

@@ -17,7 +17,7 @@ const STAGE_IMAGES = [
   {
     src: whyTownhouse,
     alt: 'Victorian North London terraced houses during an on-site visit and quote assessment',
-    objectPosition: 'center center',
+    objectPosition: 'center 65%',
   },
   {
     src: gallery6,
@@ -76,7 +76,7 @@ export const HowItWorks: React.FC = () => {
     if (lockTimerRef.current) window.clearTimeout(lockTimerRef.current);
     lockTimerRef.current = window.setTimeout(() => {
       setManualLock(false);
-    }, 1200);
+    }, 2500);
   };
 
   const progressPercent = (activeIndex / (HOW_IT_WORKS_STAGES.length - 1)) * 100;

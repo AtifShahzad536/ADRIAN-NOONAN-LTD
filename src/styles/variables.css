@@ -26,9 +26,9 @@
   /* Spacing & Layout */
   --container-max: 1240px;
   --container-narrow: 920px;
-  --section-py: 76px;
-  --section-py-tablet: 60px;
-  --section-py-mobile: 48px;
+  --section-py: 64px;
+  --section-py-tablet: 52px;
+  --section-py-mobile: 42px;
 
   /* Elevation & Transitions */
   --shadow-subtle: 0 2px 12px rgba(19, 25, 22, 0.05);

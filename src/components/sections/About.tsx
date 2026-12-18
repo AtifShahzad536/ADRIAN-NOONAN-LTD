@@ -22,6 +22,7 @@ export const About: React.FC = () => {
               loading="lazy"
               decoding="async"
               className="about-diag__img"
+              style={{ objectPosition: 'center 78%' }}
             />
             <figcaption className="about-diag__badge">
               <span className="about-diag__icon">
@@ -41,6 +42,7 @@ export const About: React.FC = () => {
               loading="lazy"
               decoding="async"
               className="about-diag__img"
+              style={{ objectPosition: '68% 52%' }}
             />
             <figcaption className="about-diag__badge">
               <span className="about-diag__icon">

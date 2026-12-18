@@ -3,7 +3,7 @@
   width: 100%;
   height: clamp(540px, 85vh, 840px);
   overflow: hidden;
-  background-color: #2B211C;
+  background-color: #F6F3EE;
 }
 
 .hero-slider__track {

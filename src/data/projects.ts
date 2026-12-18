@@ -1,5 +1,4 @@
 import hero2 from '../assets/images/hero/hero-2-brickwork.jpg';
-import hero3 from '../assets/images/hero/hero-3-period-interior.jpg';
 import hero4 from '../assets/images/hero/hero-4-craftsman-painting.jpg';
 import hero5 from '../assets/images/hero/hero-5-traditional-exterior.jpg';
 import svcRoofing from '../assets/images/services/service-roofing-carpentry.jpg';
@@ -18,6 +17,7 @@ export interface ProjectStagePhoto {
   caption: string;
   src: string;
   alt: string;
+  objectPosition?: string;
 }
 
 export interface HouseProject {
@@ -49,20 +49,23 @@ export const HOUSE_PROJECTS: HouseProject[] = [
       {
         stage: 'Before',
         caption: 'Initial assessment of existing Victorian layout, walls and timber detailing.',
-        src: hero5,
-        alt: 'Traditional London property exterior prior to refurbishment',
+        src: '/images/hero/Hero%20image%201.webp',
+        alt: 'Traditional London Victorian terraced house exterior',
+        objectPosition: 'center center',
       },
       {
         stage: 'During',
         caption: 'Careful wall preparation, plastering and joinery work across main rooms.',
-        src: gallery6,
-        alt: 'Joinery and carpentry preparation on site',
+        src: '/images/hero/Hero%20image%203.webp',
+        alt: 'Craftsman painting and finishing period reception room',
+        objectPosition: 'center center',
       },
       {
         stage: 'After',
         caption: 'Clean, finished period living room ready for occupation.',
-        src: hero3,
-        alt: 'Finished period living room with marble fireplace and sash windows',
+        src: gallery5,
+        alt: 'Finished period living room with fireplace and wall panelling',
+        objectPosition: 'center center',
       },
     ],
   },
