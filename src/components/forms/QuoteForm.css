@@ -1,0 +1,167 @@
+.quote-form {
+  background-color: var(--color-cream);
+  border: 1px solid var(--color-grey);
+  border-radius: var(--radius);
+  padding: 36px 34px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.quote-form__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.quote-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.quote-form__label {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-navy);
+}
+
+.quote-form__req {
+  color: var(--color-terracotta);
+}
+
+.quote-form__opt {
+  font-weight: 400;
+  color: var(--color-charcoal-muted);
+}
+
+.quote-form__input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 14px;
+  background-color: var(--color-white);
+  border: 1px solid rgba(23, 43, 58, 0.22);
+  border-radius: var(--radius);
+  color: var(--color-charcoal);
+  font-size: 0.9375rem;
+  transition: border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.quote-form__input:focus {
+  outline: none;
+  border-color: var(--color-navy);
+  box-shadow: 0 0 0 2px rgba(23, 43, 58, 0.12);
+}
+
+.quote-form__input.has-error {
+  border-color: var(--color-terracotta);
+}
+
+.quote-form__textarea {
+  min-height: 112px;
+  resize: vertical;
+  line-height: 1.55;
+}
+
+.quote-form__upload {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  background-color: var(--color-white);
+  border: 1px dashed rgba(23, 43, 58, 0.3);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: border-color var(--transition-base), background-color var(--transition-base);
+}
+
+.quote-form__upload:hover {
+  border-color: var(--color-navy);
+  background-color: rgba(255, 255, 255, 0.75);
+}
+
+.quote-form__upload svg {
+  color: var(--color-terracotta);
+  flex-shrink: 0;
+}
+
+.quote-form__upload-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.875rem;
+  color: var(--color-navy);
+}
+
+.quote-form__upload-text small {
+  font-size: 0.78rem;
+  color: var(--color-charcoal-muted);
+}
+
+.quote-form__checkbox-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.86rem;
+  color: var(--color-charcoal-muted);
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.quote-form__checkbox {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  flex-shrink: 0;
+  accent-color: var(--color-navy);
+}
+
+.quote-form__error {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: var(--color-terracotta);
+  font-weight: 500;
+}
+
+.quote-form-success {
+  background-color: var(--color-cream);
+  border: 1px solid var(--color-grey);
+  border-left: 3px solid var(--color-navy);
+  border-radius: var(--radius);
+  padding: 40px 34px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.quote-form-success__icon {
+  color: var(--color-terracotta);
+}
+
+.quote-form-success__body,
+.quote-form-success__note {
+  font-size: 0.95rem;
+  color: var(--color-charcoal-muted);
+  line-height: 1.65;
+}
+
+.quote-form-success__note a {
+  color: var(--color-navy);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .quote-form {
+    padding: 24px 18px;
+  }
+
+  .quote-form__grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}

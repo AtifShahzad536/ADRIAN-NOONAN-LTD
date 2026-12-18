@@ -1,0 +1,105 @@
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.15fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.contact-info .section-heading {
+  margin-bottom: 28px;
+}
+
+.contact-details {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.contact-detail-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 18px;
+  background-color: var(--color-cream);
+  border: 1px solid var(--color-grey);
+  border-radius: var(--radius);
+  transition: border-color var(--transition-base), transform var(--transition-base);
+}
+
+a.contact-detail-card:hover {
+  border-color: var(--color-navy);
+  transform: translateX(2px);
+}
+
+.contact-detail-card svg {
+  color: var(--color-terracotta);
+  flex-shrink: 0;
+}
+
+.contact-detail-card__label {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-charcoal-muted);
+}
+
+.contact-detail-card__value {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--color-navy);
+  word-break: break-word;
+}
+
+.contact-next {
+  padding: 20px 22px;
+  background-color: var(--color-cream);
+  border: 1px solid var(--color-grey);
+  border-left: 2px solid var(--color-gold);
+  border-radius: var(--radius);
+  margin-bottom: 20px;
+}
+
+.contact-next__heading {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.contact-next__list {
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 14.5px;
+  color: var(--color-charcoal-muted);
+  line-height: 1.6;
+}
+
+.contact-extra {
+  padding-top: 16px;
+  border-top: 1px solid var(--color-grey);
+}
+
+.contact-which-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14.5px;
+  font-weight: 500;
+  color: var(--color-navy);
+}
+
+.contact-which-link:hover {
+  color: var(--color-terracotta);
+}
+
+@media (max-width: 960px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}

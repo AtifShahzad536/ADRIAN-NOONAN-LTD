@@ -1,0 +1,276 @@
+.projects-blueprint {
+  background-color: #FFFFFF;
+  border-top: 1px solid #D9CFC0;
+  border-bottom: 1px solid #D9CFC0;
+  --bp-brick: #8A3324;
+  --bp-charcoal: #2B211C;
+  --bp-stone: #D9CFC0;
+}
+
+.projects-blueprint .eyebrow {
+  color: var(--bp-brick);
+}
+
+.projects-blueprint h2 {
+  color: var(--bp-charcoal);
+}
+
+.projects-blueprint__top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.projects-blueprint__top .section-heading {
+  margin-bottom: 0;
+}
+
+.blueprint-grid {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: 36px;
+  align-items: start;
+}
+
+/* Left Architectural Cutaway Panel */
+.blueprint-house-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.blueprint-canvas {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 640 / 480;
+  background-color: #F6F3EE;
+  border: 1px solid var(--bp-stone);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.blueprint-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.blueprint-hotspot {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: transparent;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  z-index: 3;
+}
+
+.blueprint-hotspot__dot {
+  width: 12px;
+  height: 12px;
+  background-color: var(--bp-brick);
+  border: 2px solid #FFFFFF;
+  border-radius: 2px;
+  box-shadow: 0 2px 6px rgba(43, 33, 28, 0.28);
+  transition: transform var(--transition-base);
+  flex-shrink: 0;
+}
+
+.blueprint-hotspot.is-active .blueprint-hotspot__dot {
+  transform: scale(1.3);
+}
+
+.blueprint-hotspot__label {
+  padding: 4px 9px;
+  background-color: #FFFFFF;
+  border: 1px solid var(--bp-stone);
+  border-radius: 2px;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--bp-charcoal);
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(43, 33, 28, 0.08);
+  transition: background-color var(--transition-base), color var(--transition-base),
+    border-color var(--transition-base);
+}
+
+.blueprint-hotspot.is-active .blueprint-hotspot__label {
+  background-color: var(--bp-charcoal);
+  border-color: var(--bp-charcoal);
+  color: #FFFFFF;
+}
+
+.blueprint-caption {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-family: var(--font-body);
+  font-size: 13px;
+  line-height: 1.5;
+  color: #544A44;
+}
+
+.blueprint-caption svg {
+  color: var(--bp-brick);
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+/* Right Active Project Panel */
+.blueprint-detail {
+  background-color: #F6F3EE;
+  border: 1px solid var(--bp-stone);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.blueprint-detail__media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: #E8E2D9;
+}
+
+.blueprint-detail__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.blueprint-detail__badge {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  background-color: var(--bp-brick);
+  color: #FFFFFF;
+  font-family: var(--font-body);
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 4px 9px;
+  border-radius: 2px;
+}
+
+.blueprint-detail__body {
+  padding: 24px 26px 26px;
+  border-top: 2px solid var(--bp-brick);
+}
+
+.blueprint-detail__area {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--bp-brick);
+  margin-bottom: 6px;
+}
+
+.blueprint-detail__title {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--bp-charcoal);
+  line-height: 1.25;
+  margin-bottom: 10px;
+}
+
+.blueprint-detail__desc {
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.65;
+  color: #544A44;
+  margin-bottom: 18px;
+}
+
+.blueprint-detail__services {
+  padding-top: 14px;
+  border-top: 1px solid var(--bp-stone);
+  margin-bottom: 20px;
+}
+
+.blueprint-detail__services-label {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #6B6058;
+  margin-bottom: 8px;
+}
+
+.blueprint-detail__tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.blueprint-detail__tags li {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--bp-charcoal);
+  background-color: #FFFFFF;
+  border: 1px solid var(--bp-stone);
+  padding: 4px 10px;
+  border-radius: 2px;
+}
+
+.blueprint-detail__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--bp-charcoal);
+  color: #FFFFFF;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 2px;
+  font-family: var(--font-body);
+  font-size: 14.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color var(--transition-base);
+}
+
+.blueprint-detail__cta svg {
+  transition: transform var(--transition-base);
+}
+
+.blueprint-detail__cta:hover {
+  background-color: var(--bp-brick);
+}
+
+.blueprint-detail__cta:hover svg {
+  transform: translateX(4px);
+}
+
+@media (max-width: 960px) {
+  .blueprint-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 560px) {
+  .blueprint-hotspot__label {
+    font-size: 10.5px;
+    padding: 3px 6px;
+  }
+
+  .blueprint-detail__body {
+    padding: 20px 18px;
+  }
+}

@@ -1,0 +1,46 @@
+.top-bar {
+  background-color: var(--color-navy);
+  color: var(--color-cream);
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+  border-bottom: 1px solid rgba(181, 154, 112, 0.25);
+}
+
+.top-bar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 36px;
+  gap: 16px;
+}
+
+.top-bar__item,
+.top-bar__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: rgba(246, 243, 237, 0.9);
+  transition: color var(--transition-base);
+}
+
+.top-bar__link:hover {
+  color: var(--color-gold-light);
+}
+
+.top-bar__contacts {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.top-bar__sep {
+  width: 1px;
+  height: 12px;
+  background-color: rgba(246, 243, 237, 0.25);
+}
+
+@media (max-width: 767px) {
+  .top-bar {
+    display: none;
+  }
+}

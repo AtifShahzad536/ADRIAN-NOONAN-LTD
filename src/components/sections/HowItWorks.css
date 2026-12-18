@@ -1,0 +1,260 @@
+.how-it-works {
+  background-color: #F6F3EE;
+  --how-brick: #8A3324;
+  --how-charcoal: #2B211C;
+  --how-stone: #D9CFC0;
+}
+
+.how-it-works .eyebrow {
+  color: var(--how-brick);
+}
+
+.how-it-works h2 {
+  color: var(--how-charcoal);
+}
+
+.journey-layout {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 64px;
+  align-items: stretch;
+}
+
+.journey-media-col {
+  position: relative;
+}
+
+/* Left Sticky Image Panel: full viewport-height panel below sticky header */
+.journey-media-sticky {
+  position: sticky;
+  top: 116px;
+}
+
+.journey-image-frame {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - 180px);
+  min-height: 440px;
+  max-height: 660px;
+  overflow: hidden;
+  border-radius: 2px;
+  border: 1px solid var(--how-stone);
+  background-color: #E8E2D9;
+}
+
+.journey-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.journey-image.is-active {
+  opacity: 1;
+}
+
+.journey-progress-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 2px 0;
+  border-bottom: 1px solid var(--how-stone);
+  padding-bottom: 12px;
+}
+
+.journey-progress-step {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--how-brick);
+}
+
+.journey-progress-name {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--how-charcoal);
+}
+
+/* Right Vertical Timeline */
+.journey-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-left: 4px;
+}
+
+.journey-track {
+  position: absolute;
+  left: 25px;
+  top: 28px;
+  bottom: 28px;
+  width: 2px;
+  background-color: var(--how-stone);
+  pointer-events: none;
+}
+
+.journey-track__fill {
+  width: 100%;
+  background-color: var(--how-brick);
+  transition: height 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.journey-step {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 24px;
+  align-items: start;
+  text-align: left;
+  background: transparent;
+  border: none;
+  padding: 36px 18px 36px 0;
+  border-radius: 2px;
+  cursor: pointer;
+  opacity: 0.45;
+  transform: translateY(4px);
+  transition: opacity 600ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.journey-step:hover {
+  opacity: 0.8;
+}
+
+.journey-step.is-active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.journey-step__num {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--how-charcoal);
+  background-color: #FFFFFF;
+  border: 1px solid var(--how-stone);
+  border-radius: 2px;
+  transition: background-color 600ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 600ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.journey-step.is-passed .journey-step__num,
+.journey-step.is-active .journey-step__num {
+  background-color: var(--how-brick);
+  border-color: var(--how-brick);
+  color: #FFFFFF;
+}
+
+.journey-step__content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 4px;
+}
+
+.journey-step__title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.3rem, 1.8vw, 1.55rem);
+  font-weight: 500;
+  color: var(--how-charcoal);
+  line-height: 1.2;
+}
+
+.journey-step__desc {
+  font-family: var(--font-body);
+  font-size: 15.5px;
+  line-height: 1.68;
+  color: #544A44;
+}
+
+.journey-step__tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 600ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.journey-step.is-active .journey-step__tags {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.journey-step__tags li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--how-charcoal);
+  background-color: #FFFFFF;
+  border: 1px solid var(--how-stone);
+  padding: 4px 10px;
+  border-radius: 2px;
+}
+
+.journey-step__tags li svg {
+  color: var(--how-brick);
+  flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+  .journey-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .journey-media-sticky {
+    top: 72px;
+    z-index: 5;
+    background-color: #F6F3EE;
+    padding-bottom: 10px;
+  }
+
+  .journey-image-frame {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+    max-height: 220px;
+  }
+
+  .journey-step {
+    padding: 16px 8px 16px 0;
+    gap: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .journey-step,
+  .journey-step__tags {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .journey-image,
+  .journey-track__fill,
+  .journey-step__num {
+    transition: none !important;
+  }
+}

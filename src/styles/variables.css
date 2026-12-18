@@ -1,0 +1,38 @@
+:root {
+  /* Modern London Builder Palette */
+  --color-navy: #1A231F;          /* Deep charcoal green */
+  --color-navy-hover: #24302B;
+  --color-navy-deep: #131916;     /* Near-black charcoal green */
+  --color-charcoal: #2B302E;      /* Soft charcoal body text */
+  --color-charcoal-muted: #5A615D;
+  --color-cream: #F7F5F0;         /* Warm off-white */
+  --color-cream-dark: #ECE8E0;
+  --color-white: #FFFFFF;
+  --color-terracotta: #8F7652;    /* Warm stone / muted brass accent */
+  --color-terracotta-hover: #786242;
+  --color-gold: #B3986B;          /* Muted brass */
+  --color-gold-light: #D1BC94;
+  --color-grey: #E2DFD7;          /* Soft architectural border */
+  --color-border-dark: rgba(247, 245, 240, 0.14);
+  --color-border-light: rgba(26, 35, 31, 0.12);
+
+  /* Typography */
+  --font-heading: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Strictly 2px Corner Radius */
+  --radius: 2px;
+
+  /* Spacing & Layout */
+  --container-max: 1240px;
+  --container-narrow: 920px;
+  --section-py: 104px;
+  --section-py-tablet: 76px;
+  --section-py-mobile: 56px;
+
+  /* Elevation & Transitions */
+  --shadow-subtle: 0 2px 12px rgba(19, 25, 22, 0.05);
+  --shadow-card: 0 8px 28px rgba(19, 25, 22, 0.07);
+  --transition-base: 300ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-slow: 700ms cubic-bezier(0.22, 1, 0.36, 1);
+}

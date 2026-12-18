@@ -1,0 +1,24 @@
+@media (max-width: 1024px) {
+  .container {
+    padding-inline: 24px;
+  }
+
+  .section {
+    padding-block: var(--section-py-tablet);
+  }
+}
+
+@media (max-width: 767px) {
+  .container {
+    padding-inline: 18px;
+  }
+
+  .section {
+    padding-block: var(--section-py-mobile);
+  }
+
+  /* Leave comfortable breathing room for sticky mobile action bar */
+  body {
+    padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+  }
+}
