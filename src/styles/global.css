@@ -108,6 +108,12 @@ textarea,
   padding-block: var(--section-py);
 }
 
+/* Skip layout/paint work for off-screen below-the-fold sections */
+main > section:nth-of-type(n + 4) {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 640px;
+}
+
 .section--cream {
   background-color: var(--color-cream);
 }

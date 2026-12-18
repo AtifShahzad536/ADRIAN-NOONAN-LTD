@@ -1,17 +1,29 @@
 import { useEffect, useState } from 'react';
 
-export function useScrollPosition(): number {
-  const [scrollY, setScrollY] = useState(0);
+export function useScrollThreshold(threshold: number): boolean {
+  const [crossed, setCrossed] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => {
-      setScrollY(window.scrollY || window.pageYOffset || 0);
+    let rafId = 0;
+
+    const check = () => {
+      rafId = 0;
+      const next = (window.scrollY || window.pageYOffset || 0) > threshold;
+      setCrossed((prev) => (prev === next ? prev : next));
     };
 
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
+    const onScroll = () => {
+      if (rafId !== 0) return;
+      rafId = window.requestAnimationFrame(check);
+    };
 
-  return scrollY;
+    check();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      if (rafId !== 0) window.cancelAnimationFrame(rafId);
+    };
+  }, [threshold]);
+
+  return crossed;
 }

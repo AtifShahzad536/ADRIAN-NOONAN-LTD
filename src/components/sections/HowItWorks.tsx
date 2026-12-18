@@ -78,7 +78,7 @@ export const HowItWorks: React.FC = () => {
             <div className="journey-track" aria-hidden="true">
               <div
                 className="journey-track__fill"
-                style={{ height: `${progressPercent}%` }}
+                style={{ transform: `scaleY(${progressPercent / 100})` }}
               />
             </div>
 

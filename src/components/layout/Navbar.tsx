@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Menu } from 'lucide-react';
 import { BUSINESS_INFO } from '../../data/business';
 import { NAV_ITEMS, type NavItem } from '../../data/navigation';
-import { useScrollPosition } from '../../hooks/useScrollPosition';
+import { useScrollThreshold } from '../../hooks/useScrollPosition';
 import { scrollToSection } from '../../utils/scroll';
 import { Container } from '../common/Container';
 import { Button } from '../common/Button';
@@ -17,8 +17,7 @@ interface NavbarProps {
 
 export const Navbar: React.FC<NavbarProps> = ({ currentRoute, onNavigate }) => {
   const [menuOpen, setMenuOpen] = useState(false);
-  const scrollY = useScrollPosition();
-  const isScrolled = scrollY > 24;
+  const isScrolled = useScrollThreshold(24);
 
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, item: NavItem) => {
     e.preventDefault();

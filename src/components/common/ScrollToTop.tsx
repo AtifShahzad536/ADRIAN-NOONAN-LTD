@@ -1,11 +1,10 @@
 import React from 'react';
 import { ArrowUp } from 'lucide-react';
-import { useScrollPosition } from '../../hooks/useScrollPosition';
+import { useScrollThreshold } from '../../hooks/useScrollPosition';
 import './ScrollToTop.css';
 
 export const ScrollToTop: React.FC = () => {
-  const scrollY = useScrollPosition();
-  const visible = scrollY > 640;
+  const visible = useScrollThreshold(640);
 
   if (!visible) return null;
 

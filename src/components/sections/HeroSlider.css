@@ -25,6 +25,7 @@
   opacity: 1;
   pointer-events: auto;
   z-index: 1;
+  will-change: opacity;
 }
 
 .hero-slider__slide img {

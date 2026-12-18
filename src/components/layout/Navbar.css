@@ -9,8 +9,7 @@
 
 .site-header--scrolled {
   box-shadow: var(--shadow-subtle);
-  background-color: rgba(246, 243, 237, 0.97);
-  backdrop-filter: blur(6px);
+  background-color: var(--color-cream);
 }
 
 .navbar__inner {

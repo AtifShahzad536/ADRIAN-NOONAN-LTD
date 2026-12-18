@@ -3,13 +3,23 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 interface UseSliderOptions {
   total: number;
   intervalMs?: number;
+  isInView?: boolean;
 }
 
-export function useSlider({ total, intervalMs = 5600 }: UseSliderOptions) {
+export function useSlider({ total, intervalMs = 5600, isInView = true }: UseSliderOptions) {
   const [activeIndex, setActiveIndex] = useState(0);
   const [prevIndex, setPrevIndex] = useState<number | null>(null);
   const [isPaused, setIsPaused] = useState(false);
+  const [isTabHidden, setIsTabHidden] = useState(
+    typeof document !== 'undefined' ? document.hidden : false
+  );
   const touchStartX = useRef<number | null>(null);
+
+  useEffect(() => {
+    const onVisibility = () => setIsTabHidden(document.hidden);
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => document.removeEventListener('visibilitychange', onVisibility);
+  }, []);
 
   const next = useCallback(() => {
     setActiveIndex((prev) => {
@@ -36,7 +46,7 @@ export function useSlider({ total, intervalMs = 5600 }: UseSliderOptions) {
   );
 
   useEffect(() => {
-    if (isPaused || total <= 1) return;
+    if (isPaused || isTabHidden || !isInView || total <= 1) return;
 
     const prefersReducedMotion =
       typeof window !== 'undefined' &&
@@ -45,7 +55,7 @@ export function useSlider({ total, intervalMs = 5600 }: UseSliderOptions) {
 
     const timer = window.setInterval(next, intervalMs);
     return () => window.clearInterval(timer);
-  }, [isPaused, intervalMs, next, total]);
+  }, [isPaused, isTabHidden, isInView, intervalMs, next, total]);
 
   const onTouchStart = (e: React.TouchEvent) => {
     touchStartX.current = e.touches[0]?.clientX ?? null;

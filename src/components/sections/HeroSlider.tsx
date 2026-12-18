@@ -1,10 +1,28 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { HERO_IMAGES } from '../../data/images';
 import { useSlider } from '../../hooks/useSlider';
 import './HeroSlider.css';
 
 export const HeroSlider: React.FC = () => {
+  const sectionRef = useRef<HTMLElement | null>(null);
+  const [isInView, setIsInView] = useState(true);
+
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          setIsInView(entry.isIntersecting);
+        }
+      },
+      { threshold: 0.05 }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
   const {
     activeIndex,
     setIsPaused,
@@ -13,19 +31,13 @@ export const HeroSlider: React.FC = () => {
     goTo,
     onTouchStart,
     onTouchEnd,
-  } = useSlider({ total: HERO_IMAGES.length, intervalMs: 5800 });
-
-  useEffect(() => {
-    HERO_IMAGES.forEach((img) => {
-      const preloader = new Image();
-      preloader.src = img.src;
-    });
-  }, []);
+  } = useSlider({ total: HERO_IMAGES.length, intervalMs: 5800, isInView });
 
   const activeCaption = HERO_IMAGES[activeIndex]?.caption;
 
   return (
     <section
+      ref={sectionRef}
       className="hero-slider"
       aria-label="Architectural photography showcase"
       aria-roledescription="carousel"
@@ -46,7 +58,7 @@ export const HeroSlider: React.FC = () => {
               <img
                 src={image.src}
                 alt={image.alt}
-                loading="eager"
+                loading={index === 0 ? 'eager' : 'lazy'}
                 decoding="async"
                 style={{ objectPosition: image.objectPosition || 'center center' }}
               />

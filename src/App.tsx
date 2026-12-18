@@ -30,10 +30,9 @@ export const App: React.FC = () => {
     if (prefersReducedMotion) return;
 
     const lenis = new Lenis({
-      duration: 1.15,
-      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      lerp: 0.14,
       smoothWheel: true,
-      touchMultiplier: 1.4,
+      touchMultiplier: 1.2,
     });
 
     let rafId = 0;
@@ -41,10 +40,29 @@ export const App: React.FC = () => {
       lenis.raf(time);
       rafId = window.requestAnimationFrame(raf);
     };
-    rafId = window.requestAnimationFrame(raf);
+
+    const startRaf = () => {
+      if (rafId === 0) rafId = window.requestAnimationFrame(raf);
+    };
+
+    const stopRaf = () => {
+      if (rafId !== 0) {
+        window.cancelAnimationFrame(rafId);
+        rafId = 0;
+      }
+    };
+
+    const onVisibility = () => {
+      if (document.hidden) stopRaf();
+      else startRaf();
+    };
+
+    if (!document.hidden) startRaf();
+    document.addEventListener('visibilitychange', onVisibility);
 
     return () => {
-      window.cancelAnimationFrame(rafId);
+      stopRaf();
+      document.removeEventListener('visibilitychange', onVisibility);
       lenis.destroy();
     };
   }, []);
